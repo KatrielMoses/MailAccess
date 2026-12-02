@@ -37,7 +37,7 @@ Proxy providers for platform checks and large harvests.
 
 Dedicated ISP IPs.
 
-### [Mango Proxy](https://mangoproxy.com/?utm_source=katrielmoses&utm_medium=partner&utm_campaign=katrielmoses_github)
+### [Mango Proxy](https://mangoproxy.com/prod-isp-static/?utm_source=katrielmoses&utm_medium=partner&utm_campaign=katrielmoses_github)
 
 Residential IPs for large harvests.
 
